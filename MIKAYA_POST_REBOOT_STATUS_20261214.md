@@ -5,3 +5,14 @@ This is an interface-level engineering status update for the unified program. Th
 Program context: [MIKAYA-SOVEREIGN](https://github.com/jenner5familynutz8389-IamDJ/mikaya-sovereign).
 
 Documentation source update only; published website build and hosting verification are separate.
+
+## Enterprise System Acceptance V1 — continuity amendment, 2026-12-27 (EST)
+
+Under the existing MIKAYA Constitution clauses 3–4, retain V1 and the existing R6 release and journal ancestry. This amendment records engineering evidence, not a new release, authority grant or signed deployment.
+
+- **Physical continuity:** A bounded bilateral telemetry production cycle was witnessed on the two physical nodes. Subsequent pinned readback confirmed matching witness heads, preserved predecessor history and no pending operations at the observed checkpoint. Continuous availability, reboot/offline recovery and physical epoch rollover still require their own acceptance evidence.
+- **Native build:** The scoped native Full LTO input/toolchain check passed. The qualified off-device Full LTO and final AArch64 engineering kernel build succeeded; required BTF identifiers were verified. Two matching owner-module candidates passed offline qualification and remain unsigned and unloaded. These are build and source findings, not evidence of a booted, signed or carrier-certified firmware release.
+- **Resource and archive continuity:** Storage and source-admission conditions were met at the bilateral readback, while broader optional workloads remained restricted. The existing encrypted backup/resume workflow was observed in progress at its last checkpoint; end-to-end archive coverage and recovery verification are not established. Preserve originals until independently verified recovery evidence exists.
+- **Remaining acceptance:** matched OEM BSP/provider and ABI verification, signing and physical boot/runtime/carrier acceptance, sustained bilateral recovery, variable real workloads and accelerator execution, public/private service and integrated product acceptance. Earlier engineering test failures remain in the qualification ledger. Mixed engineering checks are not an IQ or independent learning score.
+
+No new campaign, branch, firmware flash, settlement, release promotion or policy override is authorized or inferred by this record. Private source, cryptographic material and operational evidence remain in their restricted registers. This public amendment does not claim a website deployment or synchronized private source content.

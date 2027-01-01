@@ -54,6 +54,10 @@ Install our GitHub app from your [dashboard](https://dashboard.mintlify.com/sett
 ### Resources
 - [Mintlify documentation](https://mintlify.com/docs)
 
+## Governing MIKAYA architecture — 2027-01-01
+
+**מ → י → כ → א → י → א** — the owner-defined six-stage architecture now governs the integrated MIKAYA-SOVEREIGN transition. The [public turnkey architecture and release transition](https://github.com/jenner5familynutz8389-IamDJ/mikaya-sovereign/blob/main/docs/MIKAYA_TURNKEY_ARCHITECTURE.md) records the concrete responsibilities, activation order, additive continuity rules, independent evidence requirements and target-specific final seal. This documentation surface points to that single source instead of maintaining a competing release definition. No firmware boot, new deployment, external enrollment or financial settlement is implied by this documentation update.
+
 ## Current unified-program reference — 2026-12-30
 
 ACT-Omega is now retired from the native restart path, not an outstanding release dependency. Historical evidence is retained.
